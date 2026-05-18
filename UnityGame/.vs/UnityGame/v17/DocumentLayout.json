@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\noam9\\source\\repos\\UnityGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0392D7B9-87F8-4723-B985-4B9BD64922B2}|UnityGame\\UnityGame.csproj|c:\\users\\noam9\\source\\repos\\unitygame\\unitygame\\deadzone.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0392D7B9-87F8-4723-B985-4B9BD64922B2}|UnityGame\\UnityGame.csproj|solutionrelative:unitygame\\deadzone.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0392D7B9-87F8-4723-B985-4B9BD64922B2}|UnityGame\\UnityGame.csproj|c:\\users\\noam9\\source\\repos\\unitygame\\unitygame\\playercontroller.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0392D7B9-87F8-4723-B985-4B9BD64922B2}|UnityGame\\UnityGame.csproj|solutionrelative:unitygame\\playercontroller.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0392D7B9-87F8-4723-B985-4B9BD64922B2}|UnityGame\\UnityGame.csproj|c:\\users\\noam9\\source\\repos\\unitygame\\unitygame\\gamemanager.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0392D7B9-87F8-4723-B985-4B9BD64922B2}|UnityGame\\UnityGame.csproj|solutionrelative:unitygame\\gamemanager.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameManager.txt",
+              "DocumentMoniker": "C:\\Users\\noam9\\source\\repos\\UnityGame\\UnityGame\\GameManager.txt",
+              "RelativeDocumentMoniker": "UnityGame\\GameManager.txt",
+              "ToolTip": "C:\\Users\\noam9\\source\\repos\\UnityGame\\UnityGame\\GameManager.txt",
+              "RelativeToolTip": "UnityGame\\GameManager.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-13T19:44:50.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerController.txt",
+              "DocumentMoniker": "C:\\Users\\noam9\\source\\repos\\UnityGame\\UnityGame\\PlayerController.txt",
+              "RelativeDocumentMoniker": "UnityGame\\PlayerController.txt",
+              "ToolTip": "C:\\Users\\noam9\\source\\repos\\UnityGame\\UnityGame\\PlayerController.txt",
+              "RelativeToolTip": "UnityGame\\PlayerController.txt",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-13T19:44:52.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeadZone.txt",
+              "DocumentMoniker": "C:\\Users\\noam9\\source\\repos\\UnityGame\\UnityGame\\DeadZone.txt",
+              "RelativeDocumentMoniker": "UnityGame\\DeadZone.txt",
+              "ToolTip": "C:\\Users\\noam9\\source\\repos\\UnityGame\\UnityGame\\DeadZone.txt",
+              "RelativeToolTip": "UnityGame\\DeadZone.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-13T19:44:53.561Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

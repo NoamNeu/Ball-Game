@@ -1,0 +1,53 @@
+using UnityEngine;
+
+public class PlayerController : MonoBehaviour
+{
+    [Header("Movement")]
+    public float moveSpeed = 5f;
+
+    [Header("Character Forms")]
+    public Sprite[] characterForms; 
+    private SpriteRenderer spriteRenderer;
+    private Rigidbody2D rb;
+
+    private float moveInput;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+
+        int randomIndex = Random.Range(0, characterForms.Length);
+        spriteRenderer.sprite = characterForms[randomIndex];
+    }
+
+    void Update()
+    {
+        moveInput = Input.GetAxisRaw("Horizontal");
+
+        if (moveInput > 0)
+            spriteRenderer.flipX = false;
+        else if (moveInput < 0)
+            spriteRenderer.flipX = true;
+    }
+
+    void FixedUpdate()
+    {
+        rb.velocity = new Vector2(moveInput * moveSpeed, rb.velocity.y);
+    }
+
+    public void Eat()
+    {
+        int randomIndex = Random.Range(0, characterForms.Length);
+        spriteRenderer.sprite = characterForms[randomIndex];
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Food"))
+        {
+            Eat();
+            Destroy(other.gameObject);
+        }
+    }
+}
